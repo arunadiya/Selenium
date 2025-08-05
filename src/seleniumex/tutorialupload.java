@@ -1,0 +1,20 @@
+package seleniumex;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class tutorialupload {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+		System.setProperty("webdriver.chrome.driver", "driver\\chromedriver.exe");
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://www.tutorialspoint.com/selenium/practice/upload-download.php");
+		driver.findElement(By.xpath("//*[@id=\"downloadButton\"]")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//*[@id=\"uploadFile\"]")).click();
+	}
+
+}
